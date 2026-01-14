@@ -477,7 +477,14 @@ const Home: React.FC = () => {
                        </li>
                      ))}
                    </ul>
-                   <Button to="/markassist" variant="primary">Explore MarkAssist</Button>
+                    <Button
+                      variant="primary"
+                      onClick={() => {
+                        window.location.href = "https://markassist.taskforge.digital/";
+                      }}
+                    >
+                      Explore MarkAssist
+                    </Button>
                  </>
                ) : (
                  <>
